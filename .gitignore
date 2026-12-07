@@ -71,3 +71,7 @@ REPRISE_EN_MAIN_PROJETS.md
 *REPRISE*
 *reprise*
 
+
+# local agent memory
+*.duckdb
+*.duckdb.wal
