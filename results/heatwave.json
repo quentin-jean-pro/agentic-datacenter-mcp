@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "policy": "none",
+      "max_gpu_temp_c": 81.6,
+      "node_minutes_above_80c": 88.0,
+      "it_energy_kwh": 147.7,
+      "facility_energy_kwh": 197.3,
+      "co2_kg": 41.45,
+      "deadlines_met": "4/4"
+    },
+    {
+      "policy": "eco",
+      "max_gpu_temp_c": 78.4,
+      "node_minutes_above_80c": 0.0,
+      "it_energy_kwh": 143.8,
+      "facility_energy_kwh": 191.7,
+      "co2_kg": 40.18,
+      "deadlines_met": "3/4"
+    },
+    {
+      "policy": "eco+carbon",
+      "max_gpu_temp_c": 80.3,
+      "node_minutes_above_80c": 13.5,
+      "it_energy_kwh": 147.0,
+      "facility_energy_kwh": 195.2,
+      "co2_kg": 40.15,
+      "deadlines_met": "3/4"
+    }
+  ]
+}
